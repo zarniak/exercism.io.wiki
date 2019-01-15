@@ -11,3 +11,5 @@ reverse slice notation explanation https://stackoverflow.com/questions/21617586/
 
 squares sum https://www.programiz.com/python-programming/methods/built-in/sum
 
+python formatting https://pyformat.info/
+
